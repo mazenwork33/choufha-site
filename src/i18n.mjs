@@ -23,7 +23,7 @@ export const T = {
     story: [
       { n: '01', k: 'الدقة', h: 'نموذج مطابق بالمقاس الحقيقي',
         p: 'يُبنى كل منتج رقميًا بأبعاده الفعلية، فيرى العميل حجم القطعة الحقيقي داخل مساحته قبل أن يزور المعرض.',
-        specs: [['العرض', '86 سم'], ['العمق', '82 سم'], ['الارتفاع', '76 سم']] },
+        specs: [['العرض', '84 سم'], ['العمق', '87 سم'], ['الارتفاع', '76 سم']] },
       { n: '02', k: 'الخامات', h: 'ألوان وخامات كما في المعرض',
         p: 'نقل دقيق لملمس الأقمشة والأخشاب وألوانها، مع إمكانية تبديل اللون أو الخامة بلمسة واحدة.',
         specs: [['قماش', 'كتان · قطيفة'], ['خشب', 'زان · جوز'], ['الألوان', 'غير محدودة']] },
@@ -63,7 +63,7 @@ export const T = {
       dimsOn: 'إظهار المقاسات', dimsOff: 'إخفاء المقاسات',
       ar: 'شوفها في بيتك',
       arNote: 'افتح هذه الصفحة من هاتفك الذكي لتجربة الواقع المعزز داخل غرفتك.',
-      dims: ['العرض 86 سم', 'العمق 82 سم', 'الارتفاع 76 سم'],
+      dims: ['العرض 84 سم', 'العمق 87 سم', 'الارتفاع 76 سم'],
       alt: 'كرسي ثلاثي الأبعاد بالمقاس الحقيقي',
     },
     packages: {
@@ -137,7 +137,7 @@ export const T = {
     story: [
       { n: '01', k: 'Precision', h: 'True-to-scale digital twins',
         p: 'Every product is rebuilt with its exact dimensions, so customers see its real size in their space before visiting the showroom.',
-        specs: [['Width', '86 cm'], ['Depth', '82 cm'], ['Height', '76 cm']] },
+        specs: [['Width', '84 cm'], ['Depth', '87 cm'], ['Height', '76 cm']] },
       { n: '02', k: 'Materials', h: 'Fabrics and finishes as in store',
         p: 'Faithful textures and colours for fabric and wood, with every option switchable in a single tap.',
         specs: [['Fabric', 'Linen · Velvet'], ['Wood', 'Beech · Walnut'], ['Colours', 'Unlimited']] },
@@ -177,7 +177,7 @@ export const T = {
       dimsOn: 'Show dimensions', dimsOff: 'Hide dimensions',
       ar: 'See it at home',
       arNote: 'Open this page on your smartphone to try augmented reality in your room.',
-      dims: ['Width 86 cm', 'Depth 82 cm', 'Height 76 cm'],
+      dims: ['Width 84 cm', 'Depth 87 cm', 'Height 76 cm'],
       alt: 'True-to-scale 3D armchair',
     },
     packages: {
