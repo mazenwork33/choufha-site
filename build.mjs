@@ -19,6 +19,7 @@ const u = (p) => BASE + p;                 // link inside the site
 const abs = (p) => SITE + p;               // absolute canonical URL
 const esc = (s = '') => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const wa = (t) => cfg.whatsapp ? `https://wa.me/${cfg.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(t.waMsg)}` : null;
+const waQuote = (t, plan) => cfg.whatsapp ? `https://wa.me/${cfg.whatsapp.replace(/\D/g, '')}?text=${encodeURIComponent(t.lang === 'ar' ? `مرحبًا شوفها، أرغب في عرض سعر لباقة «${plan}».` : `Hello Choufha, I would like a quote for the ${plan} package.`)}` : null;
 const telHref = () => 'tel:' + (cfg.phoneLink || cfg.phone).replace(/\s/g, '');
 const pre = (lang) => (lang === 'ar' ? '' : '/en');
 
@@ -290,7 +291,7 @@ ${header(t, { home: true })}
         ${pk.hot ? `<span class="badge">${t.packages.badge}</span>` : ''}
         <h3>${pk.name}</h3><p class="units">${pk.units}</p>
         <ul>${pk.f.map((f) => `<li>${f}</li>`).join('')}</ul>
-        <a class="btn ${pk.hot ? 'red' : 'ghost'} block" href="#contact" data-plan="${esc(pk.name)}">${t.packages.quote}</a>
+        <a class="btn ${pk.hot ? 'red' : 'ghost'} block" href="${waQuote(t, pk.name) || '#contact'}"${cfg.whatsapp ? ' target="_blank" rel="noopener"' : ''} data-plan="${esc(pk.name)}">${t.packages.quote}</a>
       </article>`).join('')}
     </div>
     <p class="fine">${t.packages.note}</p>
