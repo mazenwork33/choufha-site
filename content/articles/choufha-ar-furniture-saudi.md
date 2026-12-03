@@ -4,7 +4,8 @@ description: تعرّف على شوفها، خدمة الواقع المعزز �
 lang: ar
 slug: choufha-ar-furniture-saudi
 date: 2026-12-03
-cover: /uploads/2026/12/choufha-founders-article-mx7hxon2.jpg
+updated: 2026-12-03
+cover: /uploads/2026/12/choufha-article-cover-mx7i2p32.jpg
 tags: [معارض الأثاث, الواقع المعزز, تقليل المرتجعات, سلة, زد, السعودية]
 draft: false
 ---
